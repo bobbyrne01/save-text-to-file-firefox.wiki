@@ -1,0 +1,1 @@
+Welcome to the save-text-to-file-addon wiki!
