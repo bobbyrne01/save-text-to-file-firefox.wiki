@@ -3,13 +3,19 @@
 ### Download
 Open terminal
 
-`git clone https://bobbyrne01@code.google.com/p/highlighted-text-to-file-ff-ext/`
+    rob@laptop:~/Desktop$ git clone https://github.com/bobbyrne01/save-text-to-file-addon.git
+    Cloning into 'save-text-to-file-addon'...
+    remote: Counting objects: 572, done.
+    remote: Compressing objects: 100% (506/506), done.
+    remote: Total 572 (delta 91), reused 502 (delta 28)
+    Receiving objects: 100% (572/572), 171.75 KiB | 225 KiB/s, done.
+    Resolving deltas: 100% (91/91), done.
 
 #### Package
 
-`cd highlighted-text-to-file-ff-ext/`
+`cd save-text-to-file-addon`
 
-`zip savetexttofile.xpi chrome.manifest install.rdf -r chrome/ -r defaults/`
+`cfx xpi`
 
 ### Installation
 
