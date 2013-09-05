@@ -14,6 +14,3 @@ Open terminal
 ### Installation
 
 Drag newly created .xpi file into a Firefox/Sea-Monkey window
-
-## On Windows ..
-Coming soon ..
