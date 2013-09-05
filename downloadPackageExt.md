@@ -13,9 +13,8 @@ Open terminal
 
 #### Package
 
-`cd save-text-to-file-addon`
-
-`cfx xpi`
+    cd save-text-to-file-addon
+    cfx xpi
 
 ### Installation
 
