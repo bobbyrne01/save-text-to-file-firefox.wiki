@@ -3,7 +3,7 @@
 ### Download
 Open terminal
 
-    rob@laptop:~/Desktop$ git clone https://github.com/bobbyrne01/save-text-to-file-addon.git
+    git clone https://github.com/bobbyrne01/save-text-to-file-addon.git
     Cloning into 'save-text-to-file-addon'...
     remote: Counting objects: 572, done.
     remote: Compressing objects: 100% (506/506), done.
@@ -14,7 +14,7 @@ Open terminal
 #### Package
 
     cd save-text-to-file-addon
-    cfx xpi
+    /path/to/addonsdk/bin/cfx xpi
 
 ### Installation
 
